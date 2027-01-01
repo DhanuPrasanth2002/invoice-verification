@@ -1,0 +1,16 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime uploads and local storage
+storage/
+invoice-verification-storage/
+sample_invoice_files/
+
+# PHP and editor files
+vendor/
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+*.log
